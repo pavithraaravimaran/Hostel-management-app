@@ -1,0 +1,29 @@
+{
+    "project_info": {
+      "project_number": "1065307703648",
+      "project_id": "hostel-a3f23",
+      "storage_bucket": "hostel-a3f23.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1065307703648:android:13a25d812d439a0c827605",
+          "android_client_info": {
+            "package_name": "com.example.intern"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyAwffMPcDpiCX0rSf0AOxdaNLZ78S1M2I4"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }
